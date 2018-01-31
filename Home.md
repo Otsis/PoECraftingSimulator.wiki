@@ -14,3 +14,4 @@ Currently the program is limited to weapons only and the odds for all the stats 
 ## Graphical content & Images
 Some of the images are taken from free image repositories, but mostly are taken from official game website, thus GGG maintains the rights to those images. The game content is kinda dark and since the crafting system mimics the in game crafting I tried to make the item display and theme as close to that one as possible.
 
+![White item](https://imgur.com/a/H47Ku)
