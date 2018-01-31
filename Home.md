@@ -15,9 +15,9 @@ Currently the program is limited to weapons only and the odds for all the stats 
 Some of the images are taken from free image repositories, but mostly are taken from official game website, thus GGG maintains the rights to those images. The game content is kinda dark and since the crafting system mimics the in game crafting I tried to make the item display and theme as close to that one as possible.
 
 ## Program content
-Missing web server - so the database file isn't currently within the program so it's to be added to the program manually currently aka the program doesn't work without it (file in web would enable easier db updates and the installation is faster since the database file doubles the program size)
-Database contains 200+ SQLite tables which store the various item stats (base item, prefixes, suffixes etc.). 
-Asynchronously downloads the necessary images.
-Persist data - saves the program state to a file on exit and loads on start up
-Data manager - saving item data and loading it from file
-Element sizes - are made by using constraints so they mostly scale with the used device.
+* Missing web server - so the database file isn't currently within the program so it's to be added to the program manually currently aka the program doesn't work without it (file in web would enable easier db updates and the installation is faster since the database file doubles the program size)
+* Database contains 200+ SQLite tables which store the various item stats (base item, prefixes, suffixes etc.). 
+* Asynchronously downloads the necessary images.
+* Persist data - saves the program state to a file on exit and loads on start up
+* Data manager - saving item data and loading it from file
+* Element sizes - are made by using constraints so they mostly scale with the used device.
