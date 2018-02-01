@@ -20,4 +20,4 @@ Some of the images are taken from free image repositories, but mostly are taken 
 * Asynchronously downloads the necessary images.
 * Persist data - saves the program state to a file on exit and loads on start up
 * Data manager - saving item data and loading it from file
-* Element sizes - are made by using constraints so they mostly scale with the used device. Some further testing is needed.
+* Element sizes - are made by using constraints so they mostly scale with the used device. Further testing is needed.
