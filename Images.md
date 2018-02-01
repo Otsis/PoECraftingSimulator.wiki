@@ -1,0 +1,1 @@
+![Crafting window](https://www.imageupload.co.uk/image/EpUt)
